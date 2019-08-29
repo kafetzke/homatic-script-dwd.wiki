@@ -1,0 +1,1 @@
+Homematic benötigt CUxD zur Ausführung der API-Abfrage
